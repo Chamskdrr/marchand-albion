@@ -22,4 +22,4 @@ Serveurs : Europe, Amériques, Asie.
 
 Prix : [Albion Online Data Project](https://www.albion-online-data.com/). Liste des objets : [ao-bin-dumps](https://github.com/ao-data/ao-bin-dumps).
 
-Projet de fan, sans lien avec Sandbox Interactive.
+Projet sans lien avec Sandbox Interactive.
